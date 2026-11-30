@@ -1,2 +1,2 @@
-# takashGAY
+# KuchinPidor
 pepeshneineFA67
